@@ -1,0 +1,8 @@
+__pycache__/
+data/external/
+data/private
+data/haystack/*/
+results/raw/*_answers.jsonl
+results/*batch_state.json
+results/raw/*_batch_state.json
+results/raw/*_batch_requests.jsonl

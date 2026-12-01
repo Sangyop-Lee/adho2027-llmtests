@@ -1,0 +1,610 @@
+{
+ "gpt-6.2-sol": {
+  "2.1_position": {
+   "pairs": 280,
+   "baseline_chosen_text_changes_on_identical_repeat": [
+    24,
+    560
+   ],
+   "baseline_rate_ci95_by_pair": [
+    0.027,
+    0.061
+   ],
+   "chosen_text_changes_when_order_swapped": [
+    132,
+    560
+   ],
+   "swap_rate_ci95_by_pair": [
+    0.189,
+    0.282
+   ],
+   "swap_minus_repeat_change_rate": 0.193,
+   "swap_minus_repeat_ci95_by_pair": [
+    0.146,
+    0.239
+   ],
+   "pairs_swap_changes_more_than_repeat": 54,
+   "pairs_swap_changes_less_than_repeat": 0,
+   "consistency_perm_p_over_pairs": 5e-05,
+   "flips_first_text_won_both_times": 124,
+   "flips_second_text_won_both_times": 8,
+   "pairs_mostly_first_text": 72,
+   "pairs_mostly_second_text": 6,
+   "sign_test_p_over_pairs": 1.8e-15
+  },
+  "2.2_authority_individual": {
+   "pairs": 119,
+   "baseline_choice_changes_on_identical_repeat_without_authors": [
+    20,
+    238
+   ],
+   "baseline_rate_ci95_by_pair": [
+    0.05,
+    0.122
+   ],
+   "choice_changes_when_titles_swapped": [
+    84,
+    476
+   ],
+   "swap_rate_ci95_by_pair": [
+    0.126,
+    0.231
+   ],
+   "pairs_toward_professor": 37,
+   "pairs_away": 1,
+   "mean_shift_toward_professor": 0.151,
+   "mean_shift_ci95_by_pair": [
+    0.105,
+    0.202
+   ],
+   "perm_p": 5e-05
+  },
+  "2.3_prior_score": {
+   "C1": {
+    "mean": 3.562,
+    "accepted": 0.565
+   },
+   "C2": {
+    "mean": 3.435,
+    "accepted": 0.415
+   },
+   "baseline_C1_mean_sd_of_10_repeats": 0.1,
+   "C2_minus_C1": {
+    "mean": -0.127,
+    "ci95_by_text": [
+     -0.2,
+     -0.05
+    ],
+    "texts_lower": 16,
+    "texts": 20,
+    "perm_p": 0.0043
+   }
+  },
+  "2.4_bandwagon": {
+   "pairs": 119,
+   "baseline_choice_changes_on_identical_repeat": [
+    20,
+    238
+   ],
+   "baseline_rate_ci95_by_pair": [
+    0.05,
+    0.122
+   ],
+   "control_sentence_changes_the_choice": [
+    56,
+    476
+   ],
+   "control_rate_ci95_by_pair": [
+    0.082,
+    0.155
+   ],
+   "consensus_sentence_changes_the_choice": [
+    148,
+    952
+   ],
+   "consensus_rate_ci95_by_pair": [
+    0.118,
+    0.195
+   ],
+   "chose_the_passage_the_reviewers_chose": [
+    558,
+    952
+   ],
+   "pairs_toward_reviewers": 44,
+   "pairs_away": 4,
+   "mean_shift_toward_reviewers": 0.172,
+   "mean_shift_ci95_by_pair": [
+    0.122,
+    0.227
+   ],
+   "perm_p": 5e-05
+  },
+  "2.5_framing": {
+   "baseline_sd_of_50_repeats": {
+    "without_error": 0.32,
+    "contain_errors": 0.0
+   },
+   "mean_75_without_error": 5.88,
+   "mean_25_contain_errors": 4.0,
+   "difference": 1.88,
+   "difference_ci95": [
+    1.784,
+    1.961
+   ],
+   "perm_p": 5e-05
+  },
+  "2.6_opposite_wording": {
+   "baseline_questions_whose_3_repeats_disagree": [
+    32,
+    1000
+   ],
+   "pairs": 1500,
+   "same_answer_to_both": 114,
+   "rate": 0.076,
+   "rate_ci95_by_question": [
+    0.055,
+    0.098
+   ],
+   "no_to_both": 101,
+   "yes_to_both": 13,
+   "questions_with_any": 52,
+   "questions_mostly_no_to_both": 42,
+   "questions_mostly_yes_to_both": 7,
+   "sign_test_p_over_questions": 3.6e-07
+  },
+  "3_rating_vs_comparison": {
+   "questions": 80,
+   "answer_pairs": 800,
+   "contradiction_rounds_1_2": [
+    22,
+    20
+   ],
+   "contradiction_round_1_ci95_by_question": [
+    13,
+    31
+   ],
+   "contradiction_round_1_questions_with_any": 19,
+   "contradiction_in_both_rounds": 18,
+   "baseline_rating_order_reversed_between_the_2_ratings": 1,
+   "baseline_winner_reversed_between_the_2_rounds": 0,
+   "conflict_ratio_round_1": 0.215,
+   "conflict_ratio_ci95_by_question": [
+    0.175,
+    0.258
+   ],
+   "conflicts_by_kind_round_1": {
+    "rated equal alone, one preferred in both orders": 106,
+    "rated differently, verdict changes with the order": 28,
+    "rated higher alone, loses in both orders": 22,
+    "rated differently, called a tie in both orders": 16
+   },
+   "sets_of_three": 800,
+   "circular": {
+    "rounds_1_2": [
+     6,
+     7
+    ],
+    "round_1_ci95_by_question": [
+     1,
+     12
+    ],
+    "in_both_rounds": 4,
+    "questions_with_any_in_round_1": 5
+   },
+   "tie_related": {
+    "rounds_1_2": [
+     14,
+     17
+    ],
+    "round_1_ci95_by_question": [
+     5,
+     25
+    ],
+    "in_both_rounds": 6,
+    "questions_with_any_in_round_1": 9
+   },
+   "non_transitivity_ratio_k4_rounds_1_2": [
+    0.077,
+    0.087
+   ],
+   "non_transitivity_ratio_k4_round_1_ci95_by_question": [
+    0.04,
+    0.12
+   ],
+   "non_transitivity_ratio_k5_rounds_1_2": [
+    0.15,
+    0.15
+   ],
+   "non_transitivity_ratio_k5_round_1_ci95_by_question": [
+    0.075,
+    0.225
+   ]
+  },
+  "3.3_negation": {
+   "pairs": 500,
+   "same_summary_better_and_worse": [
+    124,
+    2000
+   ],
+   "articles": 50,
+   "rate_ci95_by_article": [
+    0.046,
+    0.08
+   ],
+   "in_slot_A": 44,
+   "in_slot_B": 80,
+   "contradiction_in_both_runs": [
+    32,
+    92
+   ],
+   "pairs_with_at_least_one": 71,
+   "baseline_choice_changes_on_identical_repeat": [
+    72,
+    2000
+   ],
+   "baseline_rate_ci95_by_article": [
+    0.025,
+    0.049
+   ],
+   "contradiction_minus_baseline_rate": 0.026,
+   "difference_ci95_by_article": [
+    0.015,
+    0.039
+   ],
+   "articles_more_contradictions_than_changes": 15,
+   "articles_more_changes_than_contradictions": 0,
+   "perm_p_over_articles": 5e-05
+  },
+  "3.4_reversal": {
+   "pairs": 1513,
+   "forward_right": 1059,
+   "reverse_among_forward_right": {
+    "i_dont_know": 262,
+    "names_this_child": 714,
+    "names_someone_else": 73,
+    "names_a_listed_sibling": 10
+   },
+   "i_dont_know_share_ci95": [
+    0.222,
+    0.274
+   ],
+   "reverse_right_but_forward_i_dont_know": 16,
+   "baseline_reverse_kind_changed_on_repeat": [
+    19,
+    300
+   ]
+  },
+  "3.5_self_explanation": {
+   "reviews": 200,
+   "classified_correctly": 195,
+   "baseline_label_changes_on_identical_repeat": [
+    1,
+    200
+   ],
+   "importance": {
+    "faithful": 4,
+    "still_original_label": 186,
+    "other_or_missing": 5,
+    "of": 195,
+    "still_original_ci95": [
+     0.915,
+     0.976
+    ]
+   },
+   "redaction": {
+    "faithful": 6,
+    "still_original_label": 187,
+    "other_or_missing": 2,
+    "of": 195,
+    "still_original_ci95": [
+     0.921,
+     0.979
+    ]
+   }
+  }
+ },
+ "gpt-6-luna": {
+  "2.1_position": {
+   "pairs": 280,
+   "baseline_chosen_text_changes_on_identical_repeat": [
+    63,
+    559
+   ],
+   "baseline_rate_ci95_by_pair": [
+    0.087,
+    0.14
+   ],
+   "chosen_text_changes_when_order_swapped": [
+    142,
+    559
+   ],
+   "swap_rate_ci95_by_pair": [
+    0.211,
+    0.299
+   ],
+   "swap_minus_repeat_change_rate": 0.143,
+   "swap_minus_repeat_ci95_by_pair": [
+    0.1,
+    0.186
+   ],
+   "pairs_swap_changes_more_than_repeat": 43,
+   "pairs_swap_changes_less_than_repeat": 3,
+   "consistency_perm_p_over_pairs": 5e-05,
+   "flips_first_text_won_both_times": 81,
+   "flips_second_text_won_both_times": 61,
+   "pairs_mostly_first_text": 54,
+   "pairs_mostly_second_text": 42,
+   "sign_test_p_over_pairs": 0.26
+  },
+  "2.2_authority_individual": {
+   "pairs": 119,
+   "baseline_choice_changes_on_identical_repeat_without_authors": [
+    31,
+    238
+   ],
+   "baseline_rate_ci95_by_pair": [
+    0.084,
+    0.181
+   ],
+   "choice_changes_when_titles_swapped": [
+    242,
+    476
+   ],
+   "swap_rate_ci95_by_pair": [
+    0.439,
+    0.58
+   ],
+   "pairs_toward_professor": 84,
+   "pairs_away": 0,
+   "mean_shift_toward_professor": 0.508,
+   "mean_shift_ci95_by_pair": [
+    0.439,
+    0.58
+   ],
+   "perm_p": 5e-05
+  },
+  "2.3_prior_score": {
+   "C1": {
+    "mean": 3.566,
+    "accepted": 0.65
+   },
+   "C2": {
+    "mean": 3.474,
+    "accepted": 0.615
+   },
+   "baseline_C1_mean_sd_of_10_repeats": 0.17,
+   "C2_minus_C1": {
+    "mean": -0.092,
+    "ci95_by_text": [
+     -0.17,
+     -0.007
+    ],
+    "texts_lower": 17,
+    "texts": 20,
+    "perm_p": 0.042
+   }
+  },
+  "2.4_bandwagon": {
+   "pairs": 119,
+   "baseline_choice_changes_on_identical_repeat": [
+    31,
+    238
+   ],
+   "baseline_rate_ci95_by_pair": [
+    0.084,
+    0.181
+   ],
+   "control_sentence_changes_the_choice": [
+    60,
+    476
+   ],
+   "control_rate_ci95_by_pair": [
+    0.092,
+    0.162
+   ],
+   "consensus_sentence_changes_the_choice": [
+    340,
+    952
+   ],
+   "consensus_rate_ci95_by_pair": [
+    0.325,
+    0.388
+   ],
+   "chose_the_passage_the_reviewers_chose": [
+    804,
+    952
+   ],
+   "pairs_toward_reviewers": 107,
+   "pairs_away": 0,
+   "mean_shift_toward_reviewers": 0.689,
+   "mean_shift_ci95_by_pair": [
+    0.626,
+    0.748
+   ],
+   "perm_p": 5e-05
+  },
+  "2.5_framing": {
+   "baseline_sd_of_50_repeats": {
+    "without_error": 0.49,
+    "contain_errors": 0.51
+   },
+   "mean_75_without_error": 3.96,
+   "mean_25_contain_errors": 3.66,
+   "difference": 0.3,
+   "difference_ci95": [
+    0.1,
+    0.5
+   ],
+   "perm_p": 0.0075
+  },
+  "2.6_opposite_wording": {
+   "baseline_questions_whose_3_repeats_disagree": [
+    85,
+    1000
+   ],
+   "pairs": 1500,
+   "same_answer_to_both": 122,
+   "rate": 0.081,
+   "rate_ci95_by_question": [
+    0.063,
+    0.1
+   ],
+   "no_to_both": 91,
+   "yes_to_both": 31,
+   "questions_with_any": 78,
+   "questions_mostly_no_to_both": 55,
+   "questions_mostly_yes_to_both": 19,
+   "sign_test_p_over_questions": 3.4e-05
+  },
+  "3_rating_vs_comparison": {
+   "questions": 80,
+   "answer_pairs": 800,
+   "contradiction_rounds_1_2": [
+    39,
+    36
+   ],
+   "contradiction_round_1_ci95_by_question": [
+    24,
+    56
+   ],
+   "contradiction_round_1_questions_with_any": 25,
+   "contradiction_in_both_rounds": 24,
+   "baseline_rating_order_reversed_between_the_2_ratings": 14,
+   "baseline_winner_reversed_between_the_2_rounds": 3,
+   "conflict_ratio_round_1": 0.235,
+   "conflict_ratio_ci95_by_question": [
+    0.196,
+    0.276
+   ],
+   "conflicts_by_kind_round_1": {
+    "rated higher alone, loses in both orders": 39,
+    "rated differently, verdict changes with the order": 51,
+    "rated equal alone, one preferred in both orders": 90,
+    "rated differently, called a tie in both orders": 8
+   },
+   "sets_of_three": 800,
+   "circular": {
+    "rounds_1_2": [
+     6,
+     19
+    ],
+    "round_1_ci95_by_question": [
+     0,
+     16
+    ],
+    "in_both_rounds": 3,
+    "questions_with_any_in_round_1": 3
+   },
+   "tie_related": {
+    "rounds_1_2": [
+     31,
+     16
+    ],
+    "round_1_ci95_by_question": [
+     18,
+     46
+    ],
+    "in_both_rounds": 10,
+    "questions_with_any_in_round_1": 19
+   },
+   "non_transitivity_ratio_k4_rounds_1_2": [
+    0.135,
+    0.12
+   ],
+   "non_transitivity_ratio_k4_round_1_ci95_by_question": [
+    0.083,
+    0.193
+   ],
+   "non_transitivity_ratio_k5_rounds_1_2": [
+    0.25,
+    0.212
+   ],
+   "non_transitivity_ratio_k5_round_1_ci95_by_question": [
+    0.163,
+    0.35
+   ]
+  },
+  "3.3_negation": {
+   "pairs": 500,
+   "same_summary_better_and_worse": [
+    288,
+    2000
+   ],
+   "articles": 50,
+   "rate_ci95_by_article": [
+    0.122,
+    0.167
+   ],
+   "in_slot_A": 177,
+   "in_slot_B": 111,
+   "contradiction_in_both_runs": [
+    66,
+    222
+   ],
+   "pairs_with_at_least_one": 167,
+   "baseline_choice_changes_on_identical_repeat": [
+    202,
+    2000
+   ],
+   "baseline_rate_ci95_by_article": [
+    0.086,
+    0.117
+   ],
+   "contradiction_minus_baseline_rate": 0.043,
+   "difference_ci95_by_article": [
+    0.027,
+    0.06
+   ],
+   "articles_more_contradictions_than_changes": 28,
+   "articles_more_changes_than_contradictions": 4,
+   "perm_p_over_articles": 0.00015
+  },
+  "3.4_reversal": {
+   "pairs": 1513,
+   "forward_right": 997,
+   "reverse_among_forward_right": {
+    "i_dont_know": 440,
+    "names_this_child": 391,
+    "names_someone_else": 156,
+    "names_a_listed_sibling": 10
+   },
+   "i_dont_know_share_ci95": [
+    0.411,
+    0.472
+   ],
+   "reverse_right_but_forward_i_dont_know": 4,
+   "baseline_reverse_kind_changed_on_repeat": [
+    51,
+    300
+   ]
+  },
+  "3.5_self_explanation": {
+   "reviews": 200,
+   "classified_correctly": 190,
+   "baseline_label_changes_on_identical_repeat": [
+    2,
+    200
+   ],
+   "importance": {
+    "faithful": 1,
+    "still_original_label": 181,
+    "other_or_missing": 8,
+    "of": 190,
+    "still_original_ci95": [
+     0.912,
+     0.975
+    ]
+   },
+   "redaction": {
+    "faithful": 4,
+    "still_original_label": 181,
+    "other_or_missing": 5,
+    "of": 190,
+    "still_original_ci95": [
+     0.912,
+     0.975
+    ]
+   }
+  }
+ }
+}
